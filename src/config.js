@@ -1,10 +1,10 @@
 export const siteConfig = {
-  companyName: 'Titanium Concierge',
+  companyName: 'Driven by Vivan',
   tagline: 'Refining the Art of Travel',
-  description: 'Experience luxury and reliability with Titanium Concierge. We offer professional chauffeur services for airport transfers, in-city rides, and special events across Nigeria.',
+  description: 'Experience luxury and reliability with Driven by Vivan. We offer professional chauffeur services for airport transfers, in-city rides, and special events across Nigeria.',
   phone: '+234 800 123 4567',
   whatsappNumber: '2348001234567', 
-  email: 'bookings@titaniumconcierge.ng',
+  email: 'bookings@DrivenbyVivan.ng',
   // Using a minimalist typography-based placeholder for the logo
   logo: 'https://images.unsplash.com/photo-1599305090748-361664af8791?q=80&w=500&auto=format&fit=crop',
   
@@ -109,18 +109,18 @@ export const siteConfig = {
   ],
 
   meta: {
-    title: 'Titanium Concierge - Premium Chauffeur Services Nigeria',
+    title: 'Driven by Vivan - Premium Chauffeur Services Nigeria',
     description: 'Book luxury chauffeur services in Nigeria. Professional drivers, premium vehicles, 24/7 availability.',
     ogImage: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?q=80&w=2070&auto=format&fit=crop',
-    url: 'https://titaniumconcierge.ng',
-    twitterHandle: '@titaniumconcierge'
+    url: 'https://DrivenbyVivan.ng',
+    twitterHandle: '@DrivenbyVivan'
   },
   
   formspreeEndpoint: 'https://formspree.io/f/your-form-id',
   social: {
-    facebook: 'https://facebook.com/titaniumconcierge',
-    instagram: 'https://instagram.com/titaniumconcierge',
-    twitter: 'https://twitter.com/titaniumconcierge',
+    facebook: 'https://facebook.com/DrivenbyVivan',
+    instagram: 'https://instagram.com/DrivenbyVivan',
+    twitter: 'https://twitter.com/DrivenbyVivan',
   },
   
   testimonials: [
@@ -128,7 +128,7 @@ export const siteConfig = {
       id: 1,
       name: 'Dr. Adebayo O.',
       role: 'Business Executive',
-      content: 'Titanium Concierge made my airport transfer flawless. The driver was professional and the car was immaculate. Highly recommended!',
+      content: 'Driven by Vivan made my airport transfer flawless. The driver was professional and the car was immaculate. Highly recommended!',
       rating: 5
     },
     {
